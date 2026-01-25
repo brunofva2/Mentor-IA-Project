@@ -1,0 +1,9 @@
+temp_audio.wav
+*.onnx
+*.bin
+modelos_ia/
+ollama_models/
+ffmpeg/
+espeak-ng/
+__pycache__/
+.venv/
